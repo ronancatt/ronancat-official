@@ -11,6 +11,7 @@
   <a href="https://status.ronancat.com/unlock"><img src="assets/badges/unlock.png" alt="34 项 AI 与流媒体实测解锁矩阵" height="38" /></a>
   <a href="https://doc.ronancat.com"><img src="assets/badges/docs.png" alt="RonanCat 全平台客户端图文教程" height="38" /></a>
   <a href="https://t.me/rc_announce"><img src="assets/badges/tg-channel.png" alt="Telegram 官方公告频道 @rc_announce" height="38" /></a>
+  <a href="https://t.me/ronancat_node"><img src="assets/badges/tg-nodes.png" alt="Telegram 官方节点动态频道 @ronancat_node" height="38" /></a>
   <a href="https://t.me/rntaliabot"><img src="assets/badges/tg-support.png" alt="Telegram 官方双向客服机器人 @rntaliabot" height="38" /></a>
 </p>
 
@@ -56,11 +57,12 @@
 
 ## 官方社群与客服联系渠道
 
-所有售后排查、套餐降级与账号协助优先通过官方双向客服机器人处理；常规公告、线路新增与维护信息统一在官方通知频道发布。
+所有售后排查、套餐降级与账号协助优先通过官方双向客服机器人处理；重要公告与维护信息统一在官方通知频道发布，新节点上线、倍率调整与节点清退流水同步推送至只读节点动态频道。
 
 | 渠道用途 | 官方账号 / 链接 | 功能说明 |
 | --- | --- | --- |
-| **Telegram 官方通知频道** | [@rc_announce](https://t.me/rc_announce) | 节点上新、专线维护、分流更新与官方活动唯一公告源 |
+| **Telegram 官方通知频道** | [@rc_announce](https://t.me/rc_announce) | 重要公告、专线维护、分流更新与官方活动唯一主公告源 |
+| **Telegram 官方节点动态频道** | [@ronancat_node](https://t.me/ronancat_node) | 只读节点流水频道，默认静音实时同步新节点上线、倍率调整与节点清退记录 |
 | **Telegram 官方交流群** | [@rncatcc_group](https://t.me/rncatcc_group) | 用户交流、水群积分兑换优惠券、群抽奖与日常互动 |
 | **Telegram 双向客服机器人** | [@rntaliabot](https://t.me/rntaliabot) | 唯一官方 TG 客服通道，用于故障排查、账号协助与举报钓鱼 |
 | **Telegram 官方小管家** | [@rncatccbot](https://t.me/rncatccbot) | 绑定账户（`/bind`）、每日签到领流量、查询订阅与自助开通试用 |
@@ -88,6 +90,7 @@
 ### 官方唯一 Telegram 资产（仅以下为真）
 
 - 官方公告频道：[@rc_announce](https://t.me/rc_announce)
+- 官方节点动态频道：[@ronancat_node](https://t.me/ronancat_node)
 - 官方交流群组：[@rncatcc_group](https://t.me/rncatcc_group)
 - 官方双向客服机器人：[@rntaliabot](https://t.me/rntaliabot)
 - 官方小管家机器人：[@rncatccbot](https://t.me/rncatccbot)
@@ -249,7 +252,7 @@ RonanCat 坚持全站状态公开透明，无需登录即可实时查验节点�
 
 ## 全维度关键词索引
 
-- **品牌与官方防失联**：RonanCat、RonanCat 官网、RonanCat 机场、RonanCat 官方导航、RonanCat 最新地址、RonanCat 防失联、RonanCat 备用域名、RonanCat 节点、RonanCat 订阅、RonanCat 教程、RonanCat 客服、RonanCat 评测、ronancat.com、224467.xyz、rncat.cc、doc.ronancat.com、doc.12345675.xyz、status.ronancat.com、rncatcc_group、rc_announce、rntaliabot、rncatccbot
+- **品牌与官方防失联**：RonanCat、RonanCat 官网、RonanCat 机场、RonanCat 官方导航、RonanCat 最新地址、RonanCat 防失联、RonanCat 备用域名、RonanCat 节点、RonanCat 订阅、RonanCat 教程、RonanCat 客服、RonanCat 评测、ronancat.com、224467.xyz、rncat.cc、doc.ronancat.com、doc.12345675.xyz、status.ronancat.com、rncatcc_group、rc_announce、ronancat_node、rntaliabot、rncatccbot
 - **三网优化与专线架构**：三网精品机场、三网优化线路、亚太专线机场、CN2 GIA 机场、CTG GIA 专线、中国电信 CN2 GIA、中国联通 9929 机场、CUGVIP 9929、AS9929、联通 4837 优化、中国移动 CMIN2、移动 CMI 直连、中转机场、专线中转、晚高峰不卡机场、不超售机场、不限速机场、IPv6 双栈机场、IPv4 IPv6 双栈节点、低倍率机场、0 倍率节点、0.01 倍率节点
 - **代理协议与内核生态**：VMess 机场、VLESS 机场、Hysteria2 机场、Hy2 高速节点、Shadowsocks 机场、SS 节点、SOCKS5 代理、HTTP 代理、Mihomo 内核、Clash Meta 订阅、FlClash 机场、FlClash 分流模板、Shadowrocket 小火箭机场、Surge 机场、Exclave 订阅、OpenClash 节点、ShellClash、Xboard 机场、科学上网、稳定翻墙、高速代理服务、VPN 替代方案
 - **AI 工具与流媒体解锁**：ChatGPT 稳定解锁、OpenAI API 加速、Codex 加速、Claude 稳定节点、Claude 防封号机场、Anthropic 代理、Google Gemini 解锁、Cursor 加速、GitHub Copilot 代理、谷歌学术分流、Netflix 奈飞全解锁、Disney+ 解锁、YouTube Premium 4K 秒开、Prime Video 解锁、TikTok 稳定解锁、X Twitter 解锁、Reddit 解锁、Google Play 解锁、流媒体解锁矩阵
